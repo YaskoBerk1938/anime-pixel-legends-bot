@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+
+# kişisel: hesabının ayarları, kadrosu, eşyaları, ekran görüntüleri
+ayarlar.json
+durum.json
+kadro.json
+auction/
+hata.log
+son_takilma.jpg
